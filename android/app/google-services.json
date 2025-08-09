@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946643694651",
+    "project_id": "mutualfund-5ea7c",
+    "storage_bucket": "mutualfund-5ea7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946643694651:android:f2160040e56f89946a181e",
+        "android_client_info": {
+          "package_name": "com.example.mutual_fund_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKbdq4wC3eS7ak1d9KccIO-FaVHJsUcfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
